@@ -10582,5 +10582,18 @@
     "createdAt": "2026-11-27T07:54:12.308Z",
     "validUntil": "2027-11-27T07:54:12.308Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-2F7485F3",
+    "stripeSessionId": "cs_live_agyUhwmvxZZY449p1S9YeAxkkAZsehiOOViiixcKEC11nDL7u0yET43bb3",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "mari-lb@hotmail.fr",
+    "customerName": "Le bourdon marie ",
+    "isGift": true,
+    "createdAt": "2026-11-27T07:54:13.744Z",
+    "validUntil": "2027-11-27T07:54:13.744Z",
+    "status": "active"
   }
 ]
