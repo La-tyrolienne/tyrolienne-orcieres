@@ -10608,5 +10608,18 @@
     "createdAt": "2026-11-27T07:54:15.145Z",
     "validUntil": "2027-11-27T07:54:15.145Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-A231C100",
+    "stripeSessionId": "cs_live_agW5OPMjeQqO7CCO6Deqv2xn1TGIz9iO6tHSvcOvJIgZFFkJIRV4OT9DgU",
+    "season": "summer",
+    "price": 35,
+    "quantity": 1,
+    "customerEmail": "Vion.jimmy@gmail.com",
+    "customerName": "Jimmy Vion",
+    "isGift": true,
+    "createdAt": "2026-11-27T20:09:04.062Z",
+    "validUntil": "2027-11-27T20:09:04.062Z",
+    "status": "active"
   }
 ]
