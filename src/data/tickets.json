@@ -10621,5 +10621,18 @@
     "createdAt": "2026-11-27T20:09:04.062Z",
     "validUntil": "2027-11-27T20:09:04.062Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-00235C55",
+    "stripeSessionId": "cs_live_agba8AKmcz3uF87b8lC5wh8ovEKrwtQGYb9qwlISxoAzQ5hE7qKqauUlKF",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "fauquet.gilles013@gmail.com",
+    "customerName": "Fauquet Gilles",
+    "isGift": false,
+    "createdAt": "2026-11-28T17:17:42.173Z",
+    "validUntil": "2027-11-28T17:17:42.173Z",
+    "status": "active"
   }
 ]
