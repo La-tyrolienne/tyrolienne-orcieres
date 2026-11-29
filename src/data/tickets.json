@@ -10660,5 +10660,18 @@
     "createdAt": "2026-11-28T17:17:44.792Z",
     "validUntil": "2027-11-28T17:17:44.792Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-DC3C5BDC",
+    "stripeSessionId": "cs_live_ag8ZMUylL4vx2mTXzYJ0RNqIocxNwEpe0xiN96gPZwluGR46S6fVxASYHZ",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "richaud.marie05@gmail.com",
+    "customerName": "Maxence",
+    "isGift": true,
+    "createdAt": "2026-11-29T14:23:17.810Z",
+    "validUntil": "2027-11-29T14:23:17.810Z",
+    "status": "active"
   }
 ]
