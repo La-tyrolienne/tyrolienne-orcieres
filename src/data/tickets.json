@@ -10673,5 +10673,18 @@
     "createdAt": "2026-11-29T14:23:17.810Z",
     "validUntil": "2027-11-29T14:23:17.810Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-BEA26794",
+    "stripeSessionId": "cs_live_agXM4rH7FO4qbpFsvALiYW8nfizTT8ap6astutmi95IZ5PfKnjWkSHzZHH",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "brice.corrias@hotmail.fr",
+    "customerName": "Brice Corrias",
+    "isGift": true,
+    "createdAt": "2026-12-02T14:04:42.337Z",
+    "validUntil": "2027-12-02T14:04:42.337Z",
+    "status": "active"
   }
 ]
