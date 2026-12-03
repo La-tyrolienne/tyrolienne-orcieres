@@ -10686,5 +10686,18 @@
     "createdAt": "2026-12-02T14:04:42.337Z",
     "validUntil": "2027-12-02T14:04:42.337Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-881C63CC",
+    "stripeSessionId": "cs_live_agSEBnVD6GoADMuML6JB4hkflj0LiF0WocbAwiAmbxFQ3kAkHFZ69MlyzH",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "matbigot13@gmail.com",
+    "customerName": "Mathilde Bigot",
+    "isGift": true,
+    "createdAt": "2026-12-03T10:22:21.278Z",
+    "validUntil": "2027-12-03T10:22:21.278Z",
+    "status": "active"
   }
 ]
