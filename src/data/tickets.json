@@ -10725,5 +10725,17 @@
     "createdAt": "2026-12-07T15:10:08.792Z",
     "validUntil": "2027-12-07T15:10:08.792Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-E42251BD",
+    "stripeSessionId": "cs_live_agEvjl56lw2zrjGcogZZeyB5ciIRkDei3Kp3XIV9Vpr6uVP4XtYbipGo27",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "estelledumery250298@gmail.com",
+    "customerName": "Estelle Dumery",
+    "createdAt": "2026-12-07T15:10:14.425Z",
+    "validUntil": "2027-12-07T15:10:14.425Z",
+    "status": "active"
   }
 ]
