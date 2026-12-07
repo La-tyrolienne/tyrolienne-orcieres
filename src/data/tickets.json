@@ -10737,5 +10737,18 @@
     "createdAt": "2026-12-07T15:10:14.425Z",
     "validUntil": "2027-12-07T15:10:14.425Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-D5AAE278",
+    "stripeSessionId": "cs_live_agkbhl3fw4SUFLsktcoeN4Klyjh7aUeMJrJtqYUjuW7BpuAV7oKgamvv9t",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "lorenjoncour@hotmail.fr",
+    "customerName": "Loren Joncour",
+    "isGift": true,
+    "createdAt": "2026-12-07T19:54:49.470Z",
+    "validUntil": "2027-12-07T19:54:49.470Z",
+    "status": "active"
   }
 ]
