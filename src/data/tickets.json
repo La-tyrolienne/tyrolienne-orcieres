@@ -10712,5 +10712,18 @@
     "createdAt": "2026-12-05T17:20:14.452Z",
     "validUntil": "2027-12-05T17:20:14.452Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-8B7A8A9D",
+    "stripeSessionId": "cs_live_agEvjl56lw2zrjGcogZZeyB5ciIRkDei3Kp3XIV9Vpr6uVP4XtYbipGo27",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "estelledumery250298@gmail.com",
+    "customerName": "Estelle Dumery",
+    "isGift": false,
+    "createdAt": "2026-12-07T15:10:08.792Z",
+    "validUntil": "2027-12-07T15:10:08.792Z",
+    "status": "active"
   }
 ]
