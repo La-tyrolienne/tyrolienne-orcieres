@@ -10763,5 +10763,18 @@
     "createdAt": "2026-12-07T19:54:51.344Z",
     "validUntil": "2027-12-07T19:54:51.344Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-CB627BF4",
+    "stripeSessionId": "cs_live_agOpEwHJDKktHtY3VqcBaJV3mNjSvX1hEsIX09QTQMGwYA1mmMLngBfc9c",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "jlgondrexon@gmail.com",
+    "customerName": "Annette Gondrexon",
+    "isGift": true,
+    "createdAt": "2026-12-09T20:18:33.458Z",
+    "validUntil": "2027-12-09T20:18:33.458Z",
+    "status": "active"
   }
 ]
