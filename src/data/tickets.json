@@ -10776,5 +10776,18 @@
     "createdAt": "2026-12-09T20:18:33.458Z",
     "validUntil": "2027-12-09T20:18:33.458Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-795397E6",
+    "stripeSessionId": "cs_live_agy0HKMazAZv8DSRWaW5xsQwZuCsjlK9N1GNPw0OpudtW0vUrJpA9578Kh",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "sophie_aubrun@yahoo.fr",
+    "customerName": "SOPHIE AUBRUN",
+    "isGift": true,
+    "createdAt": "2026-12-11T11:57:49.106Z",
+    "validUntil": "2027-12-11T11:57:49.106Z",
+    "status": "active"
   }
 ]
