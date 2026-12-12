@@ -10789,5 +10789,18 @@
     "createdAt": "2026-12-11T11:57:49.106Z",
     "validUntil": "2027-12-11T11:57:49.106Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-D589573D",
+    "stripeSessionId": "cs_live_agqg2eB46MXBkat44GyX26TQShE1i011JKiBnXbmsas5c5TsjBbvFaqKJq",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "camille.antoine01@gmail.com",
+    "customerName": "Camille Antoine",
+    "isGift": false,
+    "createdAt": "2026-12-12T13:04:56.300Z",
+    "validUntil": "2027-12-12T13:04:56.300Z",
+    "status": "active"
   }
 ]
