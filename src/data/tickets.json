@@ -10841,5 +10841,18 @@
     "createdAt": "2026-12-12T13:05:01.303Z",
     "validUntil": "2027-12-12T13:05:01.303Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-3702ECA2",
+    "stripeSessionId": "cs_live_agbR6a7XvH64gSlqBMUV9akCUw2neom8N3m5k4qBYDybwVu6UeB0p0VWgV",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "nath.deroo@sfr.fr",
+    "customerName": "Deroo ",
+    "isGift": false,
+    "createdAt": "2026-12-13T13:37:06.804Z",
+    "validUntil": "2027-12-13T13:37:06.804Z",
+    "status": "active"
   }
 ]
