@@ -10919,5 +10919,18 @@
     "createdAt": "2026-12-15T16:13:53.391Z",
     "validUntil": "2027-12-15T16:13:53.391Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-E25AB5FE",
+    "stripeSessionId": "cs_live_agBMJuvgoButdwypGWNwHIsWwBip75P5G8BA6rHfpXVV4Wex76CjH2c47p",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "d.deletrez@orange.fr",
+    "customerName": "Deletrez David ",
+    "isGift": true,
+    "createdAt": "2026-12-15T16:23:32.759Z",
+    "validUntil": "2027-12-15T16:23:32.759Z",
+    "status": "active"
   }
 ]
