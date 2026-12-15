@@ -10867,5 +10867,18 @@
     "createdAt": "2026-12-15T07:03:10.625Z",
     "validUntil": "2027-12-15T07:03:10.625Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-0E294A0E",
+    "stripeSessionId": "cs_live_agspt27Qfc0wgco9JwBp3o7k16RXl8KhompMBKMW3Kc1oq0awT4RTOZ1Uk",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "lespagnol_13@hotmail.fr",
+    "customerName": "marques romain",
+    "isGift": true,
+    "createdAt": "2026-12-15T07:03:12.243Z",
+    "validUntil": "2027-12-15T07:03:12.243Z",
+    "status": "active"
   }
 ]
