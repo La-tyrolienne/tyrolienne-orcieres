@@ -10906,5 +10906,18 @@
     "createdAt": "2026-12-15T07:03:14.941Z",
     "validUntil": "2027-12-15T07:03:14.941Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-463CE3FA",
+    "stripeSessionId": "cs_live_ag0lB4H2UZCgURu7w6zWeyXScFiiIYGEKeXL6uRlzKe7GmHJelsYsh2l2P",
+    "season": "summer",
+    "price": 35,
+    "quantity": 1,
+    "customerEmail": "cassandrahaller08@gmail.com",
+    "customerName": "Cassandra Haller",
+    "isGift": true,
+    "createdAt": "2026-12-15T16:13:53.391Z",
+    "validUntil": "2027-12-15T16:13:53.391Z",
+    "status": "active"
   }
 ]
