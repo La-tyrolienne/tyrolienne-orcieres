@@ -10971,5 +10971,17 @@
     "createdAt": "2026-12-16T16:25:18.145Z",
     "validUntil": "2027-12-16T16:25:18.145Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-88BE6D68",
+    "stripeSessionId": "cs_live_agVIBISBmmka0H6zbMh02dZWlLDIicS05NTPYNzDuXqcYCie5HpCc9tFcE",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "clemencezim05@outlook.fr",
+    "customerName": "Clemence  Zimmermann",
+    "createdAt": "2026-12-16T16:25:25.544Z",
+    "validUntil": "2027-12-16T16:25:25.544Z",
+    "status": "active"
   }
 ]
