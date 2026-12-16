@@ -10932,5 +10932,18 @@
     "createdAt": "2026-12-15T16:23:32.759Z",
     "validUntil": "2027-12-15T16:23:32.759Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-840E5C62",
+    "stripeSessionId": "cs_live_agluCzaeQ4OnVPTgpAijTmjyVWeKp8hCrg3VvRhsEcHevhe0L498fRcusw",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "karma.andrea@live.fr",
+    "customerName": "Eve ORTEGA ",
+    "isGift": true,
+    "createdAt": "2026-12-16T16:23:33.915Z",
+    "validUntil": "2027-12-16T16:23:33.915Z",
+    "status": "active"
   }
 ]
