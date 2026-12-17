@@ -10983,5 +10983,18 @@
     "createdAt": "2026-12-16T16:25:25.544Z",
     "validUntil": "2027-12-16T16:25:25.544Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-2036764B",
+    "stripeSessionId": "cs_live_agUEagPaaSDojeQAvFcnAjo6XFl7Mi2i1fUnVK6VOlXJ9ha5zyoknTSrv5",
+    "season": "summer",
+    "price": 35,
+    "quantity": 1,
+    "customerEmail": "cloe.buissiere@hotmail.fr",
+    "customerName": "Cloe Buissiere",
+    "isGift": true,
+    "createdAt": "2026-12-17T10:26:38.205Z",
+    "validUntil": "2027-12-17T10:26:38.205Z",
+    "status": "active"
   }
 ]
