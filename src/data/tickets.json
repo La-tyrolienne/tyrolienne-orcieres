@@ -11035,5 +11035,18 @@
     "createdAt": "2026-12-19T09:24:32.461Z",
     "validUntil": "2027-12-19T09:24:32.461Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-7E1357B8",
+    "stripeSessionId": "cs_live_bgf8oxAc8mWJqqmrRTVIJ9NF1xVZ3BdG4Xap57C5iGWKYUHkWAGgRfh5cz",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "varsie@aol.com",
+    "customerName": "Della vedova Nadine ",
+    "isGift": true,
+    "createdAt": "2026-12-19T09:24:34.051Z",
+    "validUntil": "2027-12-19T09:24:34.051Z",
+    "status": "active"
   }
 ]
