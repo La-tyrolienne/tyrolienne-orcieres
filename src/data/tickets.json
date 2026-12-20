@@ -11074,5 +11074,18 @@
     "createdAt": "2026-12-19T09:24:36.914Z",
     "validUntil": "2027-12-19T09:24:36.914Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-C7B204FA",
+    "stripeSessionId": "cs_live_agZ61rPtOZQo9GSlhVjajHxgyUI4RM4UuSbtQ3NWAOfzob7qPdfa62B9Cu",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "leolargeron@hotmail.fr",
+    "customerName": "Leo Largeron",
+    "isGift": true,
+    "createdAt": "2026-12-20T18:46:05.534Z",
+    "validUntil": "2027-12-20T18:46:05.534Z",
+    "status": "active"
   }
 ]
