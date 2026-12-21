@@ -11087,5 +11087,18 @@
     "createdAt": "2026-12-20T18:46:05.534Z",
     "validUntil": "2027-12-20T18:46:05.534Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-344FC72B",
+    "stripeSessionId": "cs_live_agV4sCztQFR345fxhZNgRfvci0tFEj57M3oLkpP1PAT65DqaF6yFAfpoyv",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "djeffal.yannis@hotmail.fr",
+    "customerName": "Yannis Djeffal",
+    "isGift": false,
+    "createdAt": "2026-12-21T14:01:00.042Z",
+    "validUntil": "2027-12-21T14:01:00.042Z",
+    "status": "active"
   }
 ]
