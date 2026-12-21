@@ -11113,5 +11113,18 @@
     "createdAt": "2026-12-21T14:01:01.770Z",
     "validUntil": "2027-12-21T14:01:01.770Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-443FE485",
+    "stripeSessionId": "cs_live_agRPAs6DP4P0hGfrpRzLVpXYCVgThWdtCsob4teLC4RVzb0mCafdHXUqLW",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "sandrine.dou@orange.fr",
+    "customerName": "Dou Sandrine ",
+    "isGift": true,
+    "createdAt": "2026-12-21T20:02:02.963Z",
+    "validUntil": "2027-12-21T20:02:02.963Z",
+    "status": "active"
   }
 ]
