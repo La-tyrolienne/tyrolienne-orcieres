@@ -11139,5 +11139,18 @@
     "createdAt": "2026-12-22T08:33:00.230Z",
     "validUntil": "2027-12-22T08:33:00.230Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-9A58DB6F",
+    "stripeSessionId": "cs_live_agDhzuvxYZm6V10K2WiWOsBXIXFaj1egrbllrTqpJ7eq6g3e2JbQgnXi18",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "niniemercer@gmail.com",
+    "customerName": "Virginie Mercer",
+    "isGift": true,
+    "createdAt": "2026-12-22T20:13:37.300Z",
+    "validUntil": "2027-12-22T20:13:37.300Z",
+    "status": "active"
   }
 ]
