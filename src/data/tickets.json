@@ -11126,5 +11126,18 @@
     "createdAt": "2026-12-21T20:02:02.963Z",
     "validUntil": "2027-12-21T20:02:02.963Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-6B2375DB",
+    "stripeSessionId": "cs_live_agI4acCnxdsmrKplvSaLL2AyxWeXuKNB41sSVeN0PSHL6u4Yfd3wAbwCUg",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "tracy.froment@hotmail.fr",
+    "customerName": "TracyLONCQ",
+    "isGift": true,
+    "createdAt": "2026-12-22T08:33:00.230Z",
+    "validUntil": "2027-12-22T08:33:00.230Z",
+    "status": "active"
   }
 ]
