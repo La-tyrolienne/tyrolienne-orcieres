@@ -11191,5 +11191,18 @@
     "createdAt": "2026-12-23T11:52:14.622Z",
     "validUntil": "2027-12-23T11:52:14.622Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-CAEC168B",
+    "stripeSessionId": "cs_live_agAePiIS3eSwfFmGwGWXwkxWf6umNiwyYGL3mnRmtpfCBJgWFwnxry3Tse",
+    "season": "summer",
+    "price": 35,
+    "quantity": 1,
+    "customerEmail": "guillaumeshana@gmail.com",
+    "customerName": "GUILLAUME SHANA",
+    "isGift": true,
+    "createdAt": "2026-12-23T17:14:51.921Z",
+    "validUntil": "2027-12-23T17:14:51.921Z",
+    "status": "active"
   }
 ]
