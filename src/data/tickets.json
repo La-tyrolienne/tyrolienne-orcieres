@@ -11165,5 +11165,18 @@
     "createdAt": "2026-12-23T05:53:58.947Z",
     "validUntil": "2027-12-23T05:53:58.947Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-362F53C3",
+    "stripeSessionId": "cs_live_agInokEzw4SukqYzK4QUALUO4CO61WOaDDdw5UHeJ8dy4C3PlITuopNoBP",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "giboun@orange.fr",
+    "customerName": "THIERRY GIBERT",
+    "isGift": false,
+    "createdAt": "2026-12-23T10:35:07.642Z",
+    "validUntil": "2027-12-23T10:35:07.642Z",
+    "status": "active"
   }
 ]
