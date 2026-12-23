@@ -11230,5 +11230,18 @@
     "createdAt": "2026-12-23T18:13:34.826Z",
     "validUntil": "2027-12-23T18:13:34.826Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-12CD474E",
+    "stripeSessionId": "cs_live_ag0xDGBxmicjpLbZho0vIJz21uKeN8Q5vUjo345uxF0UPKKQCCzW3yfYkk",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "vanessa.riefle@gmail.com",
+    "customerName": "Vanessa Riefle",
+    "isGift": false,
+    "createdAt": "2026-12-23T21:30:32.982Z",
+    "validUntil": "2027-12-23T21:30:32.982Z",
+    "status": "active"
   }
 ]
