@@ -11178,5 +11178,18 @@
     "createdAt": "2026-12-23T10:35:07.642Z",
     "validUntil": "2027-12-23T10:35:07.642Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-82A3E6E5",
+    "stripeSessionId": "cs_live_ag7joVl6VoY3fXj91lmP4kRisUqmqebkPK1A8LNd5y6jHrgzOqJVpo8nix",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "plyse13@hotmail.com",
+    "customerName": "scala lyse",
+    "isGift": true,
+    "createdAt": "2026-12-23T11:52:14.622Z",
+    "validUntil": "2027-12-23T11:52:14.622Z",
+    "status": "active"
   }
 ]
