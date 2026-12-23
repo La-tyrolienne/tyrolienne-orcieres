@@ -11152,5 +11152,18 @@
     "createdAt": "2026-12-22T20:13:37.300Z",
     "validUntil": "2027-12-22T20:13:37.300Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-9A0A5DA8",
+    "stripeSessionId": "cs_live_ag0v5BEWsGv6wk1BayumyhmZLsnbWY5TyKBDcEeUTJKZYGrAz0LP5zllII",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "phil.varlet21@gmail.com",
+    "customerName": "Varlet Philippe",
+    "isGift": true,
+    "createdAt": "2026-12-23T05:53:58.947Z",
+    "validUntil": "2027-12-23T05:53:58.947Z",
+    "status": "active"
   }
 ]
