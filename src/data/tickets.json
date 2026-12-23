@@ -11217,5 +11217,18 @@
     "createdAt": "2026-12-23T17:14:53.982Z",
     "validUntil": "2027-12-23T17:14:53.982Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-8CACC601",
+    "stripeSessionId": "cs_live_agVzD5AHuOLh9Pwi0m9QaWkXMuXAYP5FZhqJeBWaEqltc4kkBCuNZ6CqI2",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "juliette.romanet@free.fr",
+    "customerName": "Juliette Romanet",
+    "isGift": true,
+    "createdAt": "2026-12-23T18:13:34.826Z",
+    "validUntil": "2027-12-23T18:13:34.826Z",
+    "status": "active"
   }
 ]
