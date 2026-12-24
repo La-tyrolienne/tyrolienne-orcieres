@@ -11243,5 +11243,18 @@
     "createdAt": "2026-12-23T21:30:32.982Z",
     "validUntil": "2027-12-23T21:30:32.982Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-8F01439C",
+    "stripeSessionId": "cs_live_agA8ryASJHgWn14GtV7r8Rxbc8EA3X4vSBOvToXU7feZCFsnaxRjMAwkac",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "betty59480@hotmail.fr",
+    "customerName": "Betty ALEXANDRE",
+    "isGift": true,
+    "createdAt": "2026-12-24T10:11:41.662Z",
+    "validUntil": "2027-12-24T10:11:41.662Z",
+    "status": "active"
   }
 ]
