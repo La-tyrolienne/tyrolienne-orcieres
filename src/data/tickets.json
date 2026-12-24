@@ -11269,5 +11269,18 @@
     "createdAt": "2026-12-24T12:19:53.882Z",
     "validUntil": "2027-12-24T12:19:53.882Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-42CEA89C",
+    "stripeSessionId": "cs_live_agCve1Wj3UZIcYHeoX8w5Ddbpai1Fun3ueZd664HQsHNKSRFdsVEjWfMlw",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "estelle.huynh@dbmail.com",
+    "customerName": "Estelle Huynh",
+    "isGift": true,
+    "createdAt": "2026-12-24T12:19:55.580Z",
+    "validUntil": "2027-12-24T12:19:55.580Z",
+    "status": "active"
   }
 ]
