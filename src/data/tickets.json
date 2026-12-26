@@ -11295,5 +11295,18 @@
     "createdAt": "2026-12-25T10:34:10.724Z",
     "validUntil": "2027-12-25T10:34:10.724Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-BF822506",
+    "stripeSessionId": "cs_live_agHQECcSNlLnjVUYq2Ocx3iHeV6Gb5hDYc0cZT1pRezps5HMeCymt7FAbN",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "bodineau.cl@gmail.com",
+    "customerName": "CLAIRE BODINEAU",
+    "isGift": false,
+    "createdAt": "2026-12-26T10:00:09.731Z",
+    "validUntil": "2027-12-26T10:00:09.731Z",
+    "status": "active"
   }
 ]
