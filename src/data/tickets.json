@@ -11373,5 +11373,18 @@
     "createdAt": "2026-12-26T12:02:41.722Z",
     "validUntil": "2027-12-26T12:02:41.722Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-EE84D1A9",
+    "stripeSessionId": "cs_live_agYDffTPZk6x6S7qRV9IDpp69jSOWJ5BLECEUVJNsq9bK5Pw9xTYymHG7W",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "sassolas.maud@gmail.com",
+    "customerName": "MAUD MOUNIER-SASSOLAS",
+    "isGift": false,
+    "createdAt": "2026-12-26T12:02:43.295Z",
+    "validUntil": "2027-12-26T12:02:43.295Z",
+    "status": "active"
   }
 ]
