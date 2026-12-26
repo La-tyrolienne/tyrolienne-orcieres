@@ -11347,5 +11347,18 @@
     "createdAt": "2026-12-26T11:05:42.984Z",
     "validUntil": "2027-12-26T11:05:42.984Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-8683F6F2",
+    "stripeSessionId": "cs_live_agfvEER9HQSRy4HpJVOrkWDqIjQERVwW0fh67k5RYdxc3mzuyn0GV1Wivi",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "audrey.louis@hotmail.fr",
+    "customerName": "Florent renet",
+    "isGift": false,
+    "createdAt": "2026-12-26T11:05:44.454Z",
+    "validUntil": "2027-12-26T11:05:44.454Z",
+    "status": "active"
   }
 ]
