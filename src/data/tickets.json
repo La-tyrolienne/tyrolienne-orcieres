@@ -11399,5 +11399,18 @@
     "createdAt": "2026-12-27T08:25:37.892Z",
     "validUntil": "2027-12-27T08:25:37.892Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-77CAB061",
+    "stripeSessionId": "cs_live_agdr65tAgVg0BvCkOjkUjI1jeqvmNeu3jM82ZATqNQSsHdJn5L9fgGN2lJ",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "chambriard.chloe@yahoo.com",
+    "customerName": "Chloe Chambriard",
+    "isGift": false,
+    "createdAt": "2026-12-27T08:25:39.321Z",
+    "validUntil": "2027-12-27T08:25:39.321Z",
+    "status": "active"
   }
 ]
