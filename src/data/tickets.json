@@ -11451,5 +11451,18 @@
     "createdAt": "2026-12-28T10:01:36.118Z",
     "validUntil": "2027-12-28T10:01:36.118Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-C61C01AD",
+    "stripeSessionId": "cs_live_agGDcQAKRCIB6oeDrw6YDzwEzcRTIfxuecIqdWgbR40DGdXd5l4UXrp3NZ",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "lucasquiblier@gmail.com",
+    "customerName": "Lucas Quiblier",
+    "isGift": false,
+    "createdAt": "2026-12-28T12:01:02.247Z",
+    "validUntil": "2027-12-28T12:01:02.247Z",
+    "status": "active"
   }
 ]
