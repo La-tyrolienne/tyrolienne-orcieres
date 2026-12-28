@@ -11477,5 +11477,18 @@
     "createdAt": "2026-12-28T12:01:03.884Z",
     "validUntil": "2027-12-28T12:01:03.884Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-A53EFEAE",
+    "stripeSessionId": "cs_live_agSm4dfcSwd83wJTfvDgO476c7PYYYUshJXBN5uIW8P746CAXSvKdJMFfj",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "justincastanier@gmail.com",
+    "customerName": "Justin Castanier",
+    "isGift": false,
+    "createdAt": "2026-12-28T12:41:28.127Z",
+    "validUntil": "2027-12-28T12:41:28.127Z",
+    "status": "active"
   }
 ]
