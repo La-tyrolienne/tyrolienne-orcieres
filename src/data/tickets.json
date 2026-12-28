@@ -11412,5 +11412,18 @@
     "createdAt": "2026-12-27T08:25:39.321Z",
     "validUntil": "2027-12-27T08:25:39.321Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-55D14BA6",
+    "stripeSessionId": "cs_live_agy1zI1OGeql1WzoVHQ3j6h2kvlU5YYHsYOVyLgWYuQCvD2ZlpjtzlQnJJ",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "alban@alban-ca.fr",
+    "customerName": "Alban Guillien",
+    "isGift": false,
+    "createdAt": "2026-12-28T09:22:57.527Z",
+    "validUntil": "2027-12-28T09:22:57.527Z",
+    "status": "active"
   }
 ]
