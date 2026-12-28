@@ -11425,5 +11425,18 @@
     "createdAt": "2026-12-28T09:22:57.527Z",
     "validUntil": "2027-12-28T09:22:57.527Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-0C7EC990",
+    "stripeSessionId": "cs_live_ag0i7LVGM0Z8B6hs9j9kGn7JhH5r5QRAKKHm65kXCCEqDjeetonfAPzGmK",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "francois.massart@gmail.com",
+    "customerName": "François Massart",
+    "isGift": false,
+    "createdAt": "2026-12-28T10:01:34.638Z",
+    "validUntil": "2027-12-28T10:01:34.638Z",
+    "status": "active"
   }
 ]
