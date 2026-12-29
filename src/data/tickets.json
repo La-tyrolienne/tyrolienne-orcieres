@@ -11698,5 +11698,18 @@
     "createdAt": "2026-12-29T12:10:52.941Z",
     "validUntil": "2027-12-29T12:10:52.941Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-49CC1F56",
+    "stripeSessionId": "cs_live_agQaSFJRM0HbFDrBuxNUt9M6Vjwbj9JJ7GbI4Zp3dpUHBEpCRaAwm0I2FW",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "emmaaa_guegan@outlook.fr",
+    "customerName": "Briens ",
+    "isGift": false,
+    "createdAt": "2026-12-29T13:40:49.774Z",
+    "validUntil": "2027-12-29T13:40:49.774Z",
+    "status": "active"
   }
 ]
