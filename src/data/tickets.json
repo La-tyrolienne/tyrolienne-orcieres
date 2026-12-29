@@ -11581,5 +11581,18 @@
     "createdAt": "2026-12-29T09:54:49.057Z",
     "validUntil": "2027-12-29T09:54:49.057Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-D0F3BFA6",
+    "stripeSessionId": "cs_live_agunE2VF5KQXX8y6NVN7XIK4JzTRFUUdVQtTNurZbTwS6iH5SQiGcHYqYj",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "supalynn@gmail.com",
+    "customerName": "Jerome Javourez",
+    "isGift": false,
+    "createdAt": "2026-12-29T11:07:28.604Z",
+    "validUntil": "2027-12-29T11:07:28.604Z",
+    "status": "active"
   }
 ]
