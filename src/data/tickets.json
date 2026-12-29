@@ -11607,5 +11607,18 @@
     "createdAt": "2026-12-29T11:58:09.481Z",
     "validUntil": "2027-12-29T11:58:09.481Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-BDC05021",
+    "stripeSessionId": "cs_live_agV5yANSvvPciUKidTXy81mfusTTwJvNq5SMMhRoQQH60NeqWZjt8YiBQf",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "audrey.quassid@icloud.com",
+    "customerName": "Audrey Quassid",
+    "isGift": false,
+    "createdAt": "2026-12-29T11:58:11.175Z",
+    "validUntil": "2027-12-29T11:58:11.175Z",
+    "status": "active"
   }
 ]
