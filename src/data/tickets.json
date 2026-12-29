@@ -11724,5 +11724,18 @@
     "createdAt": "2026-12-29T13:47:14.019Z",
     "validUntil": "2027-12-29T13:47:14.019Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-0DD7430F",
+    "stripeSessionId": "cs_live_agNMh7fJ1PZYOYbFlZZKjYCbnGQ6KNPg0MDutXix82XTOH4mtNmTDQPKXI",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "antho3417@gmail.com",
+    "customerName": "Delattre",
+    "isGift": false,
+    "createdAt": "2026-12-29T13:47:15.711Z",
+    "validUntil": "2027-12-29T13:47:15.711Z",
+    "status": "active"
   }
 ]
