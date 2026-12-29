@@ -11763,5 +11763,18 @@
     "createdAt": "2026-12-29T14:18:28.175Z",
     "validUntil": "2027-12-29T14:18:28.175Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-55BDB699",
+    "stripeSessionId": "cs_live_agnKAideoVLz8MZY9lUq3x2fKwH3fIh64Esl5IavFHww8wnASVO3fpl0la",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "emmanuel.ville34270@gmail.com",
+    "customerName": "Emmanuel Ville",
+    "isGift": false,
+    "createdAt": "2026-12-29T14:18:31.003Z",
+    "validUntil": "2027-12-29T14:18:31.003Z",
+    "status": "active"
   }
 ]
