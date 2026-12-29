@@ -11542,5 +11542,18 @@
     "createdAt": "2026-12-29T08:42:09.719Z",
     "validUntil": "2027-12-29T08:42:09.719Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-2F6FD1A9",
+    "stripeSessionId": "cs_live_agWhnc7ilSP3KXneh2vS374bM4yWUAdxXuOPBMbZGAwZNUvWw7lSJxRuHq",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "barbier.marie22@gmail.com",
+    "customerName": "BARBIER marie",
+    "isGift": false,
+    "createdAt": "2026-12-29T08:42:11.259Z",
+    "validUntil": "2027-12-29T08:42:11.259Z",
+    "status": "active"
   }
 ]
