@@ -11685,5 +11685,18 @@
     "createdAt": "2026-12-29T12:10:51.089Z",
     "validUntil": "2027-12-29T12:10:51.089Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-A1157DC2",
+    "stripeSessionId": "cs_live_agNVNWgK5S00EpZsoVUIZNG36MDRFRPMubViPYALfxelu6E3WZyCV8n6W4",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "lliiiillill@icloud.com",
+    "customerName": "Pavl Chavvat",
+    "isGift": false,
+    "createdAt": "2026-12-29T12:10:52.941Z",
+    "validUntil": "2027-12-29T12:10:52.941Z",
+    "status": "active"
   }
 ]
