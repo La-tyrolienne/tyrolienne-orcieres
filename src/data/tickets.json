@@ -11555,5 +11555,18 @@
     "createdAt": "2026-12-29T08:42:11.259Z",
     "validUntil": "2027-12-29T08:42:11.259Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-3671C74F",
+    "stripeSessionId": "cs_live_bgMgEMpFybd7yFsqSNJiUB8J6ky4NCi6FpWg8rB8Oap0srJh6aN49dcRCz",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "oceane.cailleau@gmail.com",
+    "customerName": "Oceane Cailleau",
+    "isGift": true,
+    "createdAt": "2026-12-29T09:54:47.323Z",
+    "validUntil": "2027-12-29T09:54:47.323Z",
+    "status": "active"
   }
 ]
