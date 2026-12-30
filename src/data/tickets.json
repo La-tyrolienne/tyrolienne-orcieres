@@ -11867,5 +11867,18 @@
     "createdAt": "2026-12-30T12:22:39.918Z",
     "validUntil": "2027-12-30T12:22:39.918Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-BAA03F14",
+    "stripeSessionId": "cs_live_agWypnL6eExUMMHDiifSw4ItrvJdKkAMT5NkklzqkexttJKmC7Y64HSmwP",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "pierre_luciano@yahoo.fr",
+    "customerName": "Pierre Luciano",
+    "isGift": false,
+    "createdAt": "2026-12-30T12:22:41.768Z",
+    "validUntil": "2027-12-30T12:22:41.768Z",
+    "status": "active"
   }
 ]
