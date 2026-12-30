@@ -11893,5 +11893,18 @@
     "createdAt": "2026-12-30T12:22:43.545Z",
     "validUntil": "2027-12-30T12:22:43.545Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-02220484",
+    "stripeSessionId": "cs_live_agf6Oipt0Tuf48LnG03U1jBZ08EXh8XtFGQ27FYZ6chkGdZC4CbM7XWc9n",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "tontonmimi1972@hotmail.com",
+    "customerName": "Denis Jean Michel ",
+    "isGift": false,
+    "createdAt": "2026-12-30T14:20:42.932Z",
+    "validUntil": "2027-12-30T14:20:42.932Z",
+    "status": "active"
   }
 ]
