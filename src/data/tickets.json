@@ -11815,5 +11815,18 @@
     "createdAt": "2026-12-30T10:09:41.661Z",
     "validUntil": "2027-12-30T10:09:41.661Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-15EBC826",
+    "stripeSessionId": "cs_live_agnUvCbCgW8njNFAyoWl5pDor6wfQwapJAwJBFxKbZHsfhdSSrJpTvbSrg",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "sjoberg.paulhenri@gmail.com",
+    "customerName": "Paul henri Sjoberg",
+    "isGift": false,
+    "createdAt": "2026-12-30T10:09:43.328Z",
+    "validUntil": "2027-12-30T10:09:43.328Z",
+    "status": "active"
   }
 ]
