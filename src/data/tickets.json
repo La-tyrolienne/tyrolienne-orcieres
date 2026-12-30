@@ -11828,5 +11828,18 @@
     "createdAt": "2026-12-30T10:09:43.328Z",
     "validUntil": "2027-12-30T10:09:43.328Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-6112A1CB",
+    "stripeSessionId": "cs_live_agMNAX4AqhzXsZxy2awV1qqIG0AoZlpjHCWoWNtgb7rlIBobFuYGZNaEJY",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "leaza333@gmail.com",
+    "customerName": "Azael",
+    "isGift": false,
+    "createdAt": "2026-12-30T11:10:31.702Z",
+    "validUntil": "2027-12-30T11:10:31.702Z",
+    "status": "active"
   }
 ]
