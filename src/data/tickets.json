@@ -11841,5 +11841,18 @@
     "createdAt": "2026-12-30T11:10:31.702Z",
     "validUntil": "2027-12-30T11:10:31.702Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-DB4F0688",
+    "stripeSessionId": "cs_live_ag2kWqXwByspDjT40vOQeLZJRljAuzQyuKsa7LOiQh3yylhZSSv1KWUwY3",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "elodie.laugero@gmail.com",
+    "customerName": "Elodie Laugero",
+    "isGift": false,
+    "createdAt": "2026-12-30T11:55:30.249Z",
+    "validUntil": "2027-12-30T11:55:30.249Z",
+    "status": "active"
   }
 ]
