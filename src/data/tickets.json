@@ -11958,5 +11958,18 @@
     "createdAt": "2027-01-01T09:47:31.950Z",
     "validUntil": "2028-01-01T09:47:31.950Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-9AB899FD",
+    "stripeSessionId": "cs_live_agXdjtLt2QSww42C6igmZMoNtLPm0gDnxOLxrBW4vBUtpPK3WzaAJWQgbC",
+    "season": "winter",
+    "price": 40,
+    "quantity": 1,
+    "customerEmail": "aurelie.lafosse@orange.fr",
+    "customerName": "Lafosse Aurélie",
+    "isGift": false,
+    "createdAt": "2027-01-01T09:47:33.627Z",
+    "validUntil": "2028-01-01T09:47:33.627Z",
+    "status": "active"
   }
 ]
